@@ -1,0 +1,239 @@
+{
+ "ident": "PUSQV",
+ "acft": "RV6",
+ "xpdr": "2000",
+ "pic": "Luiz",
+ "date": "___/___/2026",
+ "tas": 130,
+ "ff": 32,
+ "title": "SDIP-SNLG",
+ "etd": "05:20 BRT",
+ "alt": "9500FT",
+ "freqs": [
+  [
+   "FCA SUL (QUEBEC/KILO)",
+   "122,550"
+  ],
+  [
+   "APP-BH",
+   "120,200"
+  ],
+  [
+   "APP-BH ALTERNATIVA",
+   "128,550"
+  ],
+  [
+   "SERRA DO CIPO AIR (SNLG)",
+   "119,875"
+  ],
+  [
+   "FCA NORTE (rota alternativa)",
+   "120,425"
+  ],
+  [
+   "EMERGÊNCIA",
+   "121,500"
+  ],
+  [
+   "ATIS SBBH (PAMPULHA)",
+   "127,450"
+  ],
+  [
+   "ATIS SBCF (CONFINS)",
+   "127,850"
+  ],
+  [
+   "XPDR (AIC 27/26 – demais casos)",
+   "2000"
+  ]
+ ],
+ "freqs5": [
+  [
+   "FCA SUL",
+   "122,550"
+  ],
+  [
+   "APP-BH",
+   "120,200"
+  ],
+  [
+   "APP-BH ALT",
+   "128,550"
+  ],
+  [
+   "SERRA DO CIPÓ",
+   "119,875"
+  ],
+  [
+   "FCA NORTE",
+   "120,425"
+  ],
+  [
+   "EMERG",
+   "121,500"
+  ],
+  [
+   "ATIS SBBH",
+   "127,450"
+  ],
+  [
+   "ATIS SBCF",
+   "127,850"
+  ],
+  [
+   "XPDR",
+   "2000"
+  ]
+ ],
+ "wps": [
+  {
+   "name": "SDIP",
+   "lat": "23 02 36S",
+   "lon": "045 46 32W",
+   "alt": 1912
+  },
+  {
+   "name": "LIMITE_FIR",
+   "along": [
+    "SDIP",
+    "ITAGUARA",
+    41
+   ],
+   "alt": 9500,
+   "var": 22
+  },
+  {
+   "name": "TOD_9500>6000",
+   "along": [
+    "SDIP",
+    "ITAGUARA",
+    -15
+   ],
+   "alt": 9500,
+   "var": 22,
+   "rea": "desc. p/ 6000 ft"
+  },
+  {
+   "name": "ITAGUARA",
+   "lat": "20 23 31S",
+   "lon": "044 29 12W",
+   "alt": 6000,
+   "var": 22,
+   "rea": "limite TMA-BH",
+   "before": [
+    {
+     "t": "QNH: ATIS SBBH 127.45 / SBCF 127.85  ·  XPDR 2000  ·  chegar a ITAGUARA ≤ 6000 ft",
+     "t5": "QNH ATIS 127.45 / 127.85 · XPDR 2000 · ITAGUARA ≤ 6000 ft"
+    }
+   ]
+  },
+  {
+   "name": "TOD_6000>5500",
+   "along": [
+    "ITAGUARA",
+    "REPRESA",
+    11
+   ],
+   "alt": 6000,
+   "var": 23,
+   "rea": "REA QUEBEC 063° · 5000–6000",
+   "before": [
+    {
+     "t": "FCA SUL 122.55 – coordenar (REA QUEBEC, Classe G)  ·  HOT SPOT em REPRESA",
+     "t5": "FCA SUL 122.55 (QUEBEC) · HOT SPOT REPRESA"
+    }
+   ]
+  },
+  {
+   "name": "REPRESA",
+   "lat": "20 10 45.36S",
+   "lon": "044 17 50.74W",
+   "alt": 5500,
+   "var": 23,
+   "rea": "REA QUEBEC 063° · 5000–6000"
+  },
+  {
+   "name": "SINUOSO",
+   "lat": "19 51 37.01S",
+   "lon": "044 22 39.71W",
+   "alt": 5500,
+   "var": 23,
+   "rea": "REA KILO 010° · 5200–5500"
+  },
+  {
+   "name": "GARÇAS",
+   "lat": "19 41 55.16S",
+   "lon": "044 24 35.90W",
+   "alt": 5500,
+   "var": 23,
+   "rea": "REA KILO 012° · 4200–5500",
+   "before": [
+    {
+     "k": "atc",
+     "t": "ANTES DE GARÇAS: APP-BH 120.20 (128.55) – plano aprovado, pedir direto BALDIM 5500 ft",
+     "t5": "ANTES DE GARÇAS: APP-BH 120.20 – pedir direto BALDIM 5500"
+    }
+   ]
+  },
+  {
+   "name": "BALDIM",
+   "lat": "19 19 31.94S",
+   "lon": "043 55 49.21W",
+   "alt": 5500,
+   "var": 23,
+   "rea": "TMA-BH2 Classe C · APP",
+   "before": [
+    {
+     "k": "atc",
+     "t": "SÓ COM AUTORIZAÇÃO: escuta APP-BH  ·  sem autorização: seguir KILO/TANGO/UNIFORM (alternativa)",
+     "t5": "SÓ COM AUTZ APP-BH · sem autz: KILO/TANGO/UNIFORM"
+    }
+   ]
+  },
+  {
+   "name": "SNLG",
+   "lat": "19 23 55S",
+   "lon": "043 44 47W",
+   "alt": 3600,
+   "var": 23,
+   "rea": "descida p/ circuito",
+   "before": [
+    {
+     "k": "atc",
+     "t": "EM BALDIM: pedir descida e liberação ao APP-BH  ·  depois FCA SERRA DO CIPÓ 119.875",
+     "t5": "BALDIM: pedir descida ao APP · depois SNLG 119.875"
+    },
+    {
+     "t": "Próximo de SNLG: atenção terreno (Serra do Cipó a leste)  ·  SNLG elev. 2624 ft",
+     "t5": "Próx. SNLG: terreno Serra do Cipó a leste · elev 2624"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Rota conforme AIC N 27/26. GARÇAS–BALDIM cruza TMA-BH2 (Classe C 4100–5500): só com autorização do APP-BH. Terreno máx. ~3200 ft no trecho.",
+  "FPL item 15: N0130A095 DCT 2024S04429W/N0130A060 DCT 2011S04418W/N0130A055 DCT 1952S04423W DCT 1942S04425W DCT 1920S04356W/N0130A035 DCT",
+  "item 18: EET/SBBS0019 RMK/REA QUEBEC KILO APOS GARCAS DCT BALDIM SNLG SUJ AUTZ APP-BH  ·  tempos e combustível com VENTO ZERO"
+ ],
+ "fpl": [
+  [
+   "Item 13",
+   "SDIP0820 (UTC) – decolagem 05:20 local"
+  ],
+  [
+   "Item 15",
+   "N0130A095 DCT 2024S04429W/N0130A060 DCT 2011S04418W/N0130A055 DCT 1952S04423W DCT 1942S04425W DCT 1920S04356W/N0130A035 DCT"
+  ],
+  [
+   "Item 18",
+   "EET/SBBS0019 RMK/REA QUEBEC KILO APOS GARCAS DCT BALDIM SNLG SUJ AUTZ APP-BH"
+  ]
+ ],
+ "alt_route": "GARÇAS → FORTUNA (KILO 008°, FCA NORTE 120.425 após GARÇAS) → PARAOPEBA (TANGO 032°) → ARAÇAÍ (UNIFORM 086°) → JEQUITIBÁ (UNIFORM 101°) → descer < 4100 ft → SNLG. +26 NM, ~12 min.",
+ "notes5": [
+  "Plano aprovado: GARÇAS–BALDIM a 5500 ft, sujeito à autorização do APP-BH no rádio.",
+  "REA ECHO proibida para SNLG (item 4.3.17).",
+  "XPDR 2000 (salvo código do APP) · QNH ATIS SBBH 127.45 / SBCF 127.85.",
+  "Tempos e combustível com VENTO ZERO, sem subida/táxi – GPS corrige em voo."
+ ]
+}
